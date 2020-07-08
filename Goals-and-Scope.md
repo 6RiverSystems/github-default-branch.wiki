@@ -32,4 +32,6 @@ This is a working document and will change as the project is developed.
 * Changes to Homebrew, if needed
 * QA Bot
 
+## Limitations
 
+* We cannot change the default branch name used by `git init` or a new GitHub repository. For this reason we will provide a document on the 6RS wiki about creating a new repo, and we will list the steps to rename the default branch from `master` to `main`
