@@ -4,6 +4,8 @@ We think that terminology and names that have racist and race-based origins are 
 
 # Additional Explanation
 
+We support and are inspired by the Black Lives Matter movement https://blacklivesmatter.com/
+
 This project was created to address troubling issues related to naming conventions of Github branches, specifically the use of `master` to indicate the main working branch in a repository.
 
 The IETF has a good summary here: https://tools.ietf.org/id/draft-knodel-terminology-00.html#rfc.section.1.1.1:
