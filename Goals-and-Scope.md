@@ -4,6 +4,7 @@
 * Update branch protection rules
 * Update PR base targets
 * Update 6RS development environment scripts (infrastructure) to automagickly switch from `master` to `main`
+* BONUS: Document next steps and future actions to take, such as updating READMEs and removing black-whitelist and master-slave terminology from our source code
 
 # Scope
 
