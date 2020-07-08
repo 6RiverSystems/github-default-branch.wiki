@@ -19,7 +19,6 @@
 * Jenkins
 * Terraform
 * Atlantis
-* Semantic release https://github.com/6RiverSystems/go-semantic-release
 
 ## Other Considerations
 
