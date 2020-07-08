@@ -11,7 +11,7 @@ This is a working document and will change as the project is developed.
 # Scope
 
 * As many repositories as possible
-* Avoid any repositories that we don't know how to fix, e.g. ros (partially because of the jenkins build setup)
+* Avoid any repositories that will be potentially hard to fix, e.g. ros (partially because of the jenkins build setup)
 
 ## Affected Components
 
