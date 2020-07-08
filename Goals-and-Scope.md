@@ -3,7 +3,6 @@
 * Rename the default branch of GitHub repositories within the 6RS GitHub organization from `master` to `main`
 * Update branch protection rules
 * Update PR base targets
-* Update any README files that reference `master`
 * Update 6RS development environment scripts (infrastructure) to automagickly switch from `master` to `main`
 
 # Scope
