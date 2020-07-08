@@ -3,9 +3,9 @@ This is a working document and will change as the project is developed.
 # Goals
 
 * Rename the default branch of GitHub repositories within the 6RS GitHub organization from `master` to `main`
-* * Update branch protection rules
-* * Update PR base targets
-* * Update any README files that reference `master`
+** Update branch protection rules
+** Update PR base targets
+** Update any README files that reference `master`
 * Update 6RS development environment scripts (infrastructure) to automagickly switch from `master` to `main`
 
 # Scope
@@ -22,7 +22,7 @@ This is a working document and will change as the project is developed.
 * Terraform
 * Atlantis
 * Semantic release
-* * https://github.com/6RiverSystems/go-semantic-release
+** https://github.com/6RiverSystems/go-semantic-release
 
 Other things to consider:
 * Chuck resin app
