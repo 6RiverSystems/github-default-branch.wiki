@@ -24,7 +24,8 @@ This is a working document and will change as the project is developed.
 * Semantic release
 ** https://github.com/6RiverSystems/go-semantic-release
 
-Other things to consider:
+##Other Considerations
+
 * Chuck resin app
 * Updating internal tools (infrastructure, 6mon) to be aware of new branches
 * Updating base branch for PRs
